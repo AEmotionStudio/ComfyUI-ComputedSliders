@@ -6,7 +6,7 @@
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
 ![Status](https://img.shields.io/badge/status-research-orange.svg)
 
-[Write-up](https://aemotionstudio.github.io/ComfyUI-ComputedSliders/) • [Where it came from](#-where-this-came-from) • [Quick Start](#-quick-start) • [Sliders](#-ready-made-sliders) • [How it works](#-how-it-works) • [Results](#-what-we-found) • [Nodes](#-nodes) • [Limits](#%EF%B8%8F-limits)
+[Write-up](https://aemotionstudio.github.io/ComfyUI-ComputedSliders/) • [Hugging Face](https://huggingface.co/AEmotionStudio/computed-sliders) • [Where it came from](#-where-this-came-from) • [Quick Start](#-quick-start) • [Sliders](#-ready-made-sliders) • [How it works](#-how-it-works) • [Results](#-what-we-found) • [Nodes](#-nodes) • [Limits](#%EF%B8%8F-limits)
 
 Slider LoRAs for Krea 2, MiniMax H3, Qwen Image 2.1 and MOSS Image, computed from the model's activations instead of trained. Render prompt pairs that differ by one word, mask the concept with SAM3, record what changes inside the model on the masked tokens, and write that change into a rank-1 LoRA. The LoRA's strength is the slider. Nothing is trained.
 
@@ -37,7 +37,7 @@ Restart ComfyUI. No `pip install` is needed. Building a slider needs ComfyUI's S
 
 ### Use a ready-made slider
 
-Download a `.safetensors` file from the [v1.0.0 release](https://github.com/AEmotionStudio/ComfyUI-ComputedSliders/releases/tag/v1.0.0) into `models/loras`, and load it with **LoraLoaderModelOnly** (or any LoRA loader) on the model it was built for. The strength is the slider: positive moves toward B, negative toward A.
+Download a `.safetensors` file from the [v1.0.0 release](https://github.com/AEmotionStudio/ComfyUI-ComputedSliders/releases/tag/v1.0.0) or from [Hugging Face](https://huggingface.co/AEmotionStudio/computed-sliders) into `models/loras`, and load it with **LoraLoaderModelOnly** (or any LoRA loader) on the model it was built for. The strength is the slider: positive moves toward B, negative toward A.
 
 ### Build your own
 
