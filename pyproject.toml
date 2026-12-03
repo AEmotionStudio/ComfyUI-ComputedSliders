@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-computedsliders"
+version = "1.0.0"
+description = "Slider LoRAs computed from the model's activations instead of trained, for Krea 2, MiniMax H3, Qwen Image 2.1 and MOSS Image."
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/AEmotionStudio/ComfyUI-ComputedSliders"
+
+[tool.comfy]
+PublisherId = "aemotionstudio"
+DisplayName = "ComfyUI-ComputedSliders"
+Icon = ""
